@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Groq Chat (Client-side)</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Groq Chat — Client</h1>
+
+    <div class="controls">
+      <input id="apikey" type="text" placeholder="Masukkan GROQ API Key (gsk_...)" />
+      <select id="modelSelect">
+        <option value="llama-3.1-8b-instant">llama-3.1-8b-instant</option>
+        <option value="llama-3.3-70b-versatile">llama-3.3-70b-versatile</option>
+        <option value="meta-llama/llama-prompt-guard">meta-llama/llama-prompt-guard</option>
+      </select>
+      <button id="testKey">Cek Key</button>
+    </div>
+
+    <main id="chat" class="chat"></main>
+
+    <form id="form" class="form">
+      <input id="input" autocomplete="off" placeholder="Tulis pesan..." />
+      <button type="submit">Kirim</button>
+    </form>
+
+    <pre id="raw" class="raw" hidden></pre>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

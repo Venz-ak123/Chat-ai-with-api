@@ -1,0 +1,16 @@
+*{box-sizing:border-box}
+body{font-family:system-ui,Segoe UI,Roboto,Arial;margin:0;background:#0f172a;color:#e6eef8;display:flex;align-items:center;justify-content:center;height:100vh}
+.container{width:520px;background:linear-gradient(180deg,#071033 0,#071022 100%);border-radius:12px;padding:18px;box-shadow:0 8px 30px rgba(2,6,23,0.8)}
+h1{margin:0 0 12px 0;font-size:20px;text-align:center}
+.controls{display:flex;gap:8px;margin-bottom:12px}
+.controls input{flex:1;padding:8px;border-radius:8px;border:1px solid #223; background:#071233;color:#e6eef8}
+.controls select{padding:8px;border-radius:8px;border:1px solid #223;background:#071233;color:#e6eef8}
+.controls button{padding:8px 10px;border-radius:8px;border:0;background:#2563eb;color:white;cursor:pointer}
+.chat{height:420px;overflow:auto;padding:12px;background:#061029;border-radius:8px;border:1px solid #123; margin-bottom:12px}
+.message{margin-bottom:12px;max-width:88%;padding:10px;border-radius:10px}
+.user{margin-left:auto;background:#1f2937;color:#e6eef8;text-align:right}
+.assistant{margin-right:auto;background:#0b1220;color:#cfe9ff;text-align:left}
+.form{display:flex;gap:8px}
+.form input{flex:1;padding:10px;border-radius:8px;border:1px solid #123;background:#071233;color:#e6eef8}
+.form button{padding:10px 14px;border:0;background:#10b981;color:white;border-radius:8px}
+.raw{margin-top:12px;background:#020617;padding:10px;border-radius:8px;overflow:auto;color:#9fb4d6}
